@@ -29,7 +29,6 @@ public class ApiController {
         this.orderRepository = orderRepository;
     }
 
-    // Добавьте CORS заголовки для всех методов
     @GetMapping("/products")
     public ResponseEntity<List<Product>> getProducts() {
         try {
@@ -65,8 +64,7 @@ public class ApiController {
                     .body(Map.of("error", "Внутренняя ошибка сервера", "message", e.getMessage()));
         }
     }
-
-    // Добавьте обработчик для OPTIONS запросов (важно для CORS)
+    
     @RequestMapping(value = "/orders", method = RequestMethod.OPTIONS)
     public ResponseEntity<?> optionsOrders() {
         return ResponseEntity.ok()
