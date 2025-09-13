@@ -1,9 +1,9 @@
 package com.example.demo.service;
 
-import com.example.demo.entity.Order;
-import com.example.demo.entity.OrderItem;
-import com.example.demo.entity.Product;
+import com.example.demo.entity.*;
+import com.example.demo.repository.IngredientRepository;
 import com.example.demo.repository.OrderRepository;
+import com.example.demo.repository.ProductIngredientRepository;
 import com.example.demo.repository.ProductRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -15,10 +15,17 @@ import java.util.List;
 public class OrderService {
     private final ProductRepository productRepository;
     private final OrderRepository orderRepository;
+    private final IngredientRepository ingredientRepository;
+    private final ProductIngredientRepository productIngredientRepository;
 
-    public OrderService(ProductRepository productRepository, OrderRepository orderRepository) {
+    public OrderService(ProductRepository productRepository,
+                        OrderRepository orderRepository,
+                        IngredientRepository ingredientRepository,
+                        ProductIngredientRepository productIngredientRepository) {
         this.productRepository = productRepository;
         this.orderRepository = orderRepository;
+        this.ingredientRepository = ingredientRepository;
+        this.productIngredientRepository = productIngredientRepository;
     }
 
     @Transactional
@@ -60,6 +67,9 @@ public class OrderService {
 
             validItems.add(validItem);
             total += product.getPrice() * item.getQuantity();
+
+            checkIngredientsAvailability(product, item.getQuantity());
+            updateIngredientsStock(product, item.getQuantity());
         }
 
         if (validItems.isEmpty()) {
@@ -70,6 +80,30 @@ public class OrderService {
         order.setItems(validItems);
 
         return orderRepository.save(order);
+    }
+
+    private void checkIngredientsAvailability(Product product, int quantity) {
+        List<ProductIngredient> productIngredients = productIngredientRepository.findByProductId(product.getId());
+
+        for (ProductIngredient pi : productIngredients) {
+            double required = pi.getQuantityRequired() * quantity;
+            if (pi.getIngredient().getCurrentStock() < required) {
+                throw new RuntimeException("Недостаточно ингредиента: " + pi.getIngredient().getName() +
+                        ". Доступно: " + pi.getIngredient().getCurrentStock() +
+                        ", требуется: " + required);
+            }
+        }
+    }
+
+    private void updateIngredientsStock(Product product, int quantity) {
+        List<ProductIngredient> productIngredients = productIngredientRepository.findByProductId(product.getId());
+
+        for (ProductIngredient pi : productIngredients) {
+            Ingredient ingredient = pi.getIngredient();
+            double used = pi.getQuantityRequired() * quantity;
+            ingredient.setCurrentStock(ingredient.getCurrentStock() - used);
+            ingredientRepository.save(ingredient);
+        }
     }
 
     public List<Order> getAllOrders() {

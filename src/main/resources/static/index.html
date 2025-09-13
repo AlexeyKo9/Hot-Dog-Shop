@@ -15,6 +15,7 @@
             --dark: #2c3e50;
             --success: #27ae60;
             --warning: #f39c12;
+            --info: #3498db;
             --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
             --radius: 12px;
             --transition: all 0.3s ease;
@@ -35,7 +36,7 @@
         }
 
         .container {
-            max-width: 1200px;
+            max-width: 1400px;
             margin: 0 auto;
         }
 
@@ -66,7 +67,7 @@
             margin-bottom: 30px;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 1024px) {
             .dashboard {
                 grid-template-columns: 1fr;
             }
@@ -99,9 +100,38 @@
             color: var(--primary);
         }
 
+        .tab-buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .tab-btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            background: var(--light);
+            color: var(--dark);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
         .product-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
             gap: 15px;
         }
 
@@ -117,6 +147,7 @@
         .product-name {
             font-weight: bold;
             color: var(--secondary);
+            font-size: 1.1rem;
         }
 
         .product-info {
@@ -126,10 +157,57 @@
             font-size: 0.9rem;
         }
 
+        .ingredients-list {
+            margin-top: 8px;
+            padding: 8px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 6px;
+            font-size: 0.8rem;
+        }
+
+        .ingredient-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 4px;
+        }
+
+        .ingredients-stock {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .ingredient-card {
+            background: var(--light);
+            padding: 12px;
+            border-radius: 8px;
+            border-left: 4px solid var(--info);
+        }
+
+        .ingredient-card.low-stock {
+            border-left-color: var(--accent);
+        }
+
+        .ingredient-name {
+            font-weight: bold;
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+
+        .ingredient-details {
+            font-size: 0.85rem;
+        }
+
+        .ingredient-details div {
+            margin-bottom: 4px;
+        }
+
         .quantity-control {
             display: flex;
             align-items: center;
             gap: 10px;
+            margin-top: 10px;
         }
 
         .quantity-btn {
@@ -170,6 +248,7 @@
             display: flex;
             justify-content: space-between;
             margin-bottom: 10px;
+            padding: 5px 0;
         }
 
         .total {
@@ -207,6 +286,11 @@
             color: white;
         }
 
+        .btn-info {
+            background: var(--info);
+            color: white;
+        }
+
         .stats-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -233,8 +317,31 @@
             font-size: 0.9rem;
         }
 
-        .product-stock {
-            margin-top: 5px;
+        .ingredient-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .ingredient-card {
+            background: var(--light);
+            padding: 12px;
+            border-radius: 8px;
+            border-left: 4px solid var(--info);
+        }
+
+        .ingredient-card.low-stock {
+            border-left-color: var(--accent);
+        }
+
+        .ingredient-name {
+            font-weight: bold;
+            color: var(--secondary);
+        }
+
+        .ingredient-details {
+            margin-top: 8px;
             font-size: 0.85rem;
         }
 
@@ -285,6 +392,34 @@
             display: flex;
             gap: 15px;
             margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1001;
+        }
+
+        .modal-content {
+            background: white;
+            margin: 5% auto;
+            padding: 20px;
+            border-radius: var(--radius);
+            max-width: 600px;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .close-modal {
+            float: right;
+            font-size: 1.5rem;
+            cursor: pointer;
         }
     </style>
 </head>
@@ -293,7 +428,7 @@
     <div class="container">
         <header>
             <h1><i class="fas fa-hotdog"></i> HotDog Shop</h1>
-            <p class="subtitle">Система учёта заказов и управления продажами</p>
+            <p class="subtitle">Система учёта заказов и управления ингредиентами</p>
         </header>
 
         <div class="dashboard">
@@ -302,8 +437,22 @@
                     <i class="fas fa-utensils"></i>
                     <h2>Меню и заказ</h2>
                 </div>
-                <div id="products" class="product-grid">
-                    <div class="loading">Загрузка меню...</div>
+
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="showTab('products-tab')">Товары</button>
+                    <button class="tab-btn" onclick="showTab('ingredients-tab')">Ингредиенты</button>
+                </div>
+
+                <div id="products-tab" class="tab-content active">
+                    <div id="products" class="product-grid">
+                        <div class="loading">Загрузка меню...</div>
+                    </div>
+                </div>
+
+                <div id="ingredients-tab" class="tab-content">
+                    <div id="ingredients-list" class="ingredient-grid">
+                        <div class="loading">Загрузка ингредиентов...</div>
+                    </div>
                 </div>
 
                 <div class="order-summary">
@@ -322,6 +471,9 @@
                         <button class="btn btn-secondary" onclick="clearOrder()">
                             <i class="fas fa-trash"></i> Очистить
                         </button>
+                        <button class="btn btn-info" onclick="showIngredientsModal()">
+                            <i class="fas fa-info"></i> Состав
+                        </button>
                     </div>
                 </div>
             </div>
@@ -338,14 +490,33 @@
                             <div class="stat-value" id="total-revenue">0</div>
                             <div class="stat-label">рублей</div>
                         </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Всего товаров</div>
+                            <div class="stat-value" id="total-products">0</div>
+                            <div class="stat-label">позиций</div>
+                        </div>
                     </div>
 
                     <h3 style="margin-top: 20px;">Остатки на складе</h3>
                     <div id="stock-list">
                         <!-- Тут будут остатки товаров -->
                     </div>
+
+                    <h3 style="margin-top: 20px;">Ингредиенты</h3>
+                    <div id="ingredients-stock">
+                        <!-- Тут будут остатки ингредиентов -->
+                    </div>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно для состава -->
+    <div id="ingredients-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h3>Состав выбранных товаров</h3>
+            <div id="modal-ingredients-list"></div>
         </div>
     </div>
 
@@ -354,15 +525,11 @@
     </div>
 
     <script>
-        // Ваш JavaScript код остаётся без изменений
         let products = [];
+        let ingredients = [];
         let selectedItems = [];
         let totalRevenue = 0;
-
-        document.addEventListener('DOMContentLoaded', () => {
-            loadProducts();
-            loadStats();
-        });
+        let currentTab = 'products-tab';
 
         function showNotification(message, isError = false) {
             const notification = document.getElementById('notification');
@@ -381,12 +548,84 @@
             }, 3000);
         }
 
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            document.getElementById(tabId).classList.add('active');
+            document.querySelector(`.tab-btn[onclick="showTab('${tabId}')"]`).classList.add('active');
+            currentTab = tabId;
+        }
+
+        function closeModal() {
+            document.getElementById('ingredients-modal').style.display = 'none';
+        }
+
+        async function loadIngredients() {
+            try {
+                const response = await fetch("/api/ingredients");
+                if (!response.ok) throw new Error("Ошибка загрузки ингредиентов");
+
+                ingredients = await response.json();
+                renderIngredients();
+            } catch (error) {
+                console.error("Ошибка загрузки ингредиентов:", error);
+            }
+        }
+
+        function renderIngredients() {
+            const container = document.getElementById('ingredients-list');
+            container.innerHTML = '';
+
+            ingredients.forEach(ingredient => {
+                const isLowStock = ingredient.currentStock < ingredient.minStock;
+                const card = document.createElement('div');
+                card.className = `ingredient-card ${isLowStock ? 'low-stock' : ''}`;
+
+                card.innerHTML = `
+                <div class="ingredient-name">${ingredient.name}</div>
+                <div class="ingredient-details">
+                    <div>На складе: ${ingredient.currentStock} ${ingredient.unit}</div>
+                    <div>Мин. запас: ${ingredient.minStock} ${ingredient.unit}</div>
+                    <div>Цена: ${ingredient.price} руб./${ingredient.unit}</div>
+                    <div class="${isLowStock ? 'low-stock' : ''}">
+                        ${isLowStock ? '⚠️ Низкий запас' : '✓ В наличии'}
+                    </div>
+                </div>
+            `;
+
+                container.appendChild(card);
+            });
+        }
+
         async function loadProducts() {
             try {
                 const response = await fetch("/api/products");
                 if (!response.ok) throw new Error("Ошибка загрузки товаров");
 
                 products = await response.json();
+
+                // Загружаем ингредиенты для каждого продукта с обработкой ошибок
+                for (let product of products) {
+                    try {
+                        const ingredientsResponse = await fetch(`/api/products/${product.id}/ingredients`);
+                        if (ingredientsResponse.ok) {
+                            product.ingredients = await ingredientsResponse.json();
+                            console.log(`Ингредиенты для ${product.name}:`, product.ingredients);
+                        } else {
+                            product.ingredients = [];
+                        }
+                    } catch (error) {
+                        console.error(`Ошибка загрузки ингредиентов для ${product.name}:`, error);
+                        product.ingredients = [];
+                    }
+                    product.available = true;
+                }
+
                 renderProducts();
             } catch (error) {
                 showNotification("Ошибка загрузки товаров: " + error.message, true);
@@ -401,32 +640,51 @@
                 const productItem = document.createElement('div');
                 productItem.className = 'product-item';
 
-                productItem.innerHTML = `
-                    <div class="product-name">${product.name}</div>
-                    <div class="product-info">
-                        <span>Цена: ${product.price} руб.</span>
-                        <span class="product-stock ${product.quantity < 5 ? 'low-stock' : ''}">
-                            ${product.quantity} шт. в наличии
-                        </span>
-                    </div>
-                    <div class="quantity-control">
-                        <button class="quantity-btn" onclick="changeQuantity(${product.id}, -1)">
-                            <i class="fas fa-minus"></i>
-                        </button>
-                        <input 
-                            type="number" 
-                            id="prod_${product.id}" 
-                            class="quantity-input" 
-                            min="0" 
-                            max="${product.quantity}"
-                            value="0" 
-                            onchange="updateQuantity(${product.id}, this.value)"
-                        >
-                        <button class="quantity-btn" onclick="changeQuantity(${product.id}, 1)">
-                            <i class="fas fa-plus"></i>
-                        </button>
+                const isAvailable = true;
+                const availabilityText = "✓ В наличии";
+
+                let ingredientsHtml = '';
+                if (product.ingredients && product.ingredients.length > 0) {
+                    ingredientsHtml = '<div class="ingredients-list"><strong>Состав:</strong>';
+                    product.ingredients.forEach(pi => {
+                        const ingredientName = pi.ingredient?.name || pi.ingredientName || 'Неизвестный';
+                        const unit = pi.ingredient?.unit || pi.unit || 'шт';
+                        const quantityRequired = pi.quantityRequired || 0;
+
+                        ingredientsHtml += `
+                    <div class="ingredient-item">
+                        <span>${ingredientName}</span>
+                        <span>${quantityRequired} ${unit}</span>
                     </div>
                 `;
+                    });
+                    ingredientsHtml += '</div>';
+                }
+
+                productItem.innerHTML = `
+            <div class="product-name">${product.name}</div>
+            <div class="product-info">
+                <span>Цена: ${product.price} руб.</span>
+                <span class="product-stock">${availabilityText}</span>
+            </div>
+            ${ingredientsHtml}
+            <div class="quantity-control">
+                <button class="quantity-btn" onclick="changeQuantity(${product.id}, -1)">
+                    <i class="fas fa-minus"></i>
+                </button>
+                <input
+                    type="number"
+                    id="prod_${product.id}"
+                    class="quantity-input"
+                    min="0"
+                    value="0"
+                    onchange="updateQuantity(${product.id}, this.value)"
+                >
+                <button class="quantity-btn" onclick="changeQuantity(${product.id}, 1)">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        `;
 
                 productsContainer.appendChild(productItem);
             });
@@ -438,8 +696,10 @@
             const newValue = Math.max(0, currentValue + delta);
 
             const product = products.find(p => p.id === productId);
-            if (newValue > product.quantity) {
-                showNotification(`Недостаточно товара "${product.name}" на складе`, true);
+
+            // Проверяем доступность перед изменением
+            if (!product.available) {
+                showNotification(`Товар "${product.name}" временно недоступен`, true);
                 return;
             }
 
@@ -451,13 +711,13 @@
             const quantity = parseInt(value) || 0;
             const product = products.find(p => p.id === productId);
 
-            if (quantity > product.quantity) {
-                showNotification(`Недостаточно товара "${product.name}" на складе`, true);
-                document.getElementById(`prod_${productId}`).value = product.quantity;
-                updateOrderItem(productId, product.quantity);
-            } else {
-                updateOrderItem(productId, quantity);
+            if (!product.available) {
+                showNotification(`Товар "${product.name}" временно недоступен`, true);
+                document.getElementById(`prod_${productId}`).value = 0;
+                return;
             }
+
+            updateOrderItem(productId, quantity);
         }
 
         function updateOrderItem(productId, quantity) {
@@ -500,11 +760,11 @@
                 total += itemTotal;
 
                 itemsHTML += `
-                    <div class="summary-item">
-                        <span>${product.name} x${item.quantity}</span>
-                        <span>${itemTotal.toFixed(2)} руб.</span>
-                    </div>
-                `;
+                <div class="summary-item">
+                    <span>${product.name} x${item.quantity}</span>
+                    <span>${itemTotal.toFixed(2)} руб.</span>
+                </div>
+            `;
             });
 
             orderItemsContainer.innerHTML = itemsHTML;
@@ -519,13 +779,21 @@
             });
 
             updateOrderSummary();
-            showNotification("Заказ очищен");
         }
 
         async function createOrder() {
             if (selectedItems.length === 0) {
                 showNotification("Выберите хотя бы один товар", true);
                 return;
+            }
+
+            // Проверяем доступность всех выбранных товаров
+            for (const item of selectedItems) {
+                const product = products.find(p => p.id === item.product.id);
+                if (!product.available) {
+                    showNotification(`Товар "${product.name}" больше не доступен`, true);
+                    return;
+                }
             }
 
             const orderBtn = document.getElementById('order-btn');
@@ -565,6 +833,7 @@
 
                 clearOrder();
                 await loadProducts();
+                await loadIngredients();
                 await loadStats();
 
             } catch (error) {
@@ -576,14 +845,12 @@
             }
         }
 
-        // Проверка доступности API
         async function checkApiHealth() {
             try {
                 const response = await fetch("/api/health");
                 if (!response.ok) {
                     throw new Error("API недоступен");
                 }
-                console.log("API доступен");
                 return true;
             } catch (error) {
                 console.error("API недоступен:", error);
@@ -591,15 +858,6 @@
                 return false;
             }
         }
-
-        // Проверяем API при загрузке страницы
-        document.addEventListener('DOMContentLoaded', async () => {
-            const apiAvailable = await checkApiHealth();
-            if (apiAvailable) {
-                await loadProducts();
-                await loadStats();
-            }
-        });
 
         async function loadStats() {
             try {
@@ -610,31 +868,166 @@
                 totalRevenue = data.revenue || 0;
 
                 document.getElementById('total-revenue').textContent = totalRevenue.toFixed(2);
+                document.getElementById('total-products').textContent = data.products ? data.products.length : 0;
 
+                // Остатки товаров
                 const stockList = document.getElementById('stock-list');
                 stockList.innerHTML = '';
 
-                data.products.forEach(product => {
-                    const stockItem = document.createElement('div');
-                    stockItem.className = 'product-item';
-                    stockItem.innerHTML = `
-                        <div class="product-name">${product.name}</div>
-                        <div class="product-info">
-                            <span>Цена: ${product.price} руб.</span>
-                            <span class="product-stock ${product.quantity < 5 ? 'low-stock' : ''}">
-                                ${product.quantity} шт. в наличии
-                            </span>
+                if (data.products) {
+                    data.products.forEach(product => {
+                        const stockItem = document.createElement('div');
+                        stockItem.className = 'product-item';
+                        stockItem.innerHTML = `
+                    <div class="product-name">${product.name}</div>
+                    <div class="product-info">
+                        <span>Цена: ${product.price} руб.</span>
+                        <span class="product-stock ${product.quantity < 5 ? 'low-stock' : ''}">
+                            ${product.quantity} шт. в наличии
+                        </span>
+                    </div>
+                `;
+                        stockList.appendChild(stockItem);
+                    });
+                }
+
+                // Ингредиенты - ОБНОВЛЕННАЯ ЧАСТЬ
+                const ingredientsStock = document.getElementById('ingredients-stock');
+                ingredientsStock.innerHTML = '';
+
+                if (data.ingredients) {
+                    data.ingredients.forEach(ingredient => {
+                        const isLowStock = ingredient.currentStock < ingredient.minStock;
+                        const card = document.createElement('div');
+                        card.className = `ingredient-card ${isLowStock ? 'low-stock' : ''}`;
+
+                        card.innerHTML = `
+                    <div class="ingredient-name">${ingredient.name}</div>
+                    <div class="ingredient-details">
+                        <div>На складе: ${ingredient.currentStock} ${ingredient.unit}</div>
+                        <div>Мин. запас: ${ingredient.minStock} ${ingredient.unit}</div>
+                        <div>Цена: ${ingredient.price} руб./${ingredient.unit}</div>
+                        <div class="${isLowStock ? 'low-stock' : ''}">
+                            ${isLowStock ? '⚠️ Низкий запас' : '✓ В наличии'}
                         </div>
-                    `;
-                    stockList.appendChild(stockItem);
-                });
+                    </div>
+                `;
+
+                        ingredientsStock.appendChild(card);
+                    });
+                } else {
+                    ingredientsStock.innerHTML = '<p>Данные об ингредиентах не загружены</p>';
+                }
 
             } catch (error) {
                 showNotification("Ошибка загрузки статистики: " + error.message, true);
             }
         }
 
+        function showIngredientsModal() {
+            if (selectedItems.length === 0) {
+                showNotification("Сначала выберите товары", true);
+                return;
+            }
+
+            const modal = document.getElementById('ingredients-modal');
+            const list = document.getElementById('modal-ingredients-list');
+
+            let ingredientsMap = new Map();
+
+            selectedItems.forEach(item => {
+                const product = products.find(p => p.id === item.product.id);
+                if (product.ingredients && product.ingredients.length > 0) {
+                    product.ingredients.forEach(pi => {
+                        const ingredientId = pi.ingredient?.id || pi.ingredientId || Math.random();
+                        const ingredientName = pi.ingredient?.name || pi.ingredientName || 'Неизвестный ингредиент';
+                        const unit = pi.ingredient?.unit || pi.unit || 'шт';
+                        const quantityRequired = pi.quantityRequired || 0;
+
+                        if (ingredientsMap.has(ingredientId)) {
+                            ingredientsMap.get(ingredientId).quantity += quantityRequired * item.quantity;
+                        } else {
+                            ingredientsMap.set(ingredientId, {
+                                name: ingredientName,
+                                quantity: quantityRequired * item.quantity,
+                                unit: unit
+                            });
+                        }
+                    });
+                }
+            });
+
+            if (ingredientsMap.size === 0) {
+                list.innerHTML = '<p>Нет данных о составе</p>';
+            } else {
+                let html = '<div class="ingredient-grid">';
+                ingredientsMap.forEach((value, key) => {
+                    html += `
+                <div class="ingredient-card">
+                    <div class="ingredient-name">${value.name}</div>
+                    <div class="ingredient-details">
+                        ${value.quantity} ${value.unit} требуется
+                    </div>
+                </div>
+            `;
+                });
+                html += '</div>';
+                list.innerHTML = html;
+            }
+
+            modal.style.display = 'block';
+        }
+
+        // Функция проверки доступности продукта по ингредиентам
+        async function checkProductAvailability(product) {
+            if (!product.ingredients || product.ingredients.length === 0) {
+                return false;
+            }
+
+            try {
+                // Загружаем текущие остатки ингредиентов
+                const ingredientsResponse = await fetch("/api/ingredients");
+                if (!ingredientsResponse.ok) return false;
+
+                const allIngredients = await ingredientsResponse.json();
+                const ingredientMap = new Map();
+                allIngredients.forEach(ing => ingredientMap.set(ing.id, ing));
+
+                // Проверяем достаточно ли каждого ингредиента
+                for (const pi of product.ingredients) {
+                    const ingredientId = pi.ingredient?.id || pi.ingredientId;
+                    const ingredient = ingredientMap.get(ingredientId);
+                    if (!ingredient || ingredient.currentStock < pi.quantityRequired) {
+                        return false;
+                    }
+                }
+
+                return true;
+            } catch (error) {
+                console.error("Ошибка проверки доступности:", error);
+                return false;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', async () => {
+            const apiAvailable = await checkApiHealth();
+            if (apiAvailable) {
+                await loadProducts();
+                await loadIngredients();
+                await loadStats();
+            }
+        });
+
         setInterval(loadStats, 30000);
+
+        // Закрытие модального окна при клике вне его
+        window.onclick = function (event) {
+            const modal = document.getElementById('ingredients-modal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        };
+
     </script>
 </body>
 

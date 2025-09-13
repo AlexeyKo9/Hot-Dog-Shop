@@ -5,6 +5,8 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 
 @Entity
@@ -27,15 +29,17 @@ public class Product {
     @Column(nullable = false)
     private double price;
 
-    // Конструктор по умолчанию для Jackson
+    @JsonIgnore
+    @OneToMany(mappedBy = "product", cascade = CascadeType.ALL, orphanRemoval = true)
+    private List<ProductIngredient> ingredients = new ArrayList<>();
+
+    // Конструкторы
     public Product() {}
 
-    // Конструктор с ID для десериализации
     public Product(Long id) {
         this.id = id;
     }
 
-    // Конструктор с параметрами для DataLoader
     public Product(String name, int quantity, double price) {
         this.name = name;
         this.quantity = quantity;
@@ -43,17 +47,78 @@ public class Product {
     }
 
     // Геттеры и сеттеры
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
+    public Long getId() {
+        return id;
+    }
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
+    public void setId(Long id) {
+        this.id = id;
+    }
 
-    public int getQuantity() { return quantity; }
-    public void setQuantity(int quantity) { this.quantity = quantity; }
+    public String getName() {
+        return name;
+    }
 
-    public double getPrice() { return price; }
-    public void setPrice(double price) { this.price = price; }
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
+    public List<ProductIngredient> getIngredients() {
+        return ingredients;
+    }
+
+    public void setIngredients(List<ProductIngredient> ingredients) {
+        this.ingredients = ingredients;
+    }
+
+    // Вспомогательные методы для управления ингредиентами
+    public void addIngredient(ProductIngredient ingredient) {
+        ingredients.add(ingredient);
+        ingredient.setProduct(this);
+    }
+
+    public void removeIngredient(ProductIngredient ingredient) {
+        ingredients.remove(ingredient);
+        ingredient.setProduct(null);
+    }
+
+    // Метод для расчета себестоимости продукта
+    public double calculateCost() {
+        if (ingredients == null || ingredients.isEmpty()) {
+            return 0.0;
+        }
+
+        return ingredients.stream()
+                .mapToDouble(pi -> pi.getIngredient().getPrice() * pi.getQuantityRequired())
+                .sum();
+    }
+
+    // Метод для проверки доступности ингредиентов
+    public boolean hasEnoughIngredients(int quantity) {
+        if (ingredients == null) {
+            return false;
+        }
+
+        return ingredients.stream()
+                .allMatch(pi -> pi.getIngredient().getCurrentStock() >=
+                        pi.getQuantityRequired() * quantity);
+    }
 
     @Override
     public boolean equals(Object o) {
@@ -75,6 +140,7 @@ public class Product {
                 ", name='" + name + '\'' +
                 ", quantity=" + quantity +
                 ", price=" + price +
+                ", ingredientsCount=" + (ingredients != null ? ingredients.size() : 0) +
                 '}';
     }
 }

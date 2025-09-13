@@ -44,16 +44,11 @@ public class OrderItem {
     public void setQuantity(int quantity) { this.quantity = quantity; }
 
     // Вспомогательный метод для получения ID продукта
+    @Transient
+    private Long productId;
+
     public Long getProductId() {
         return product != null ? product.getId() : null;
-    }
-
-    // Вспомогательный метод для установки продукта по ID
-    public void setProductId(Long productId) {
-        if (productId != null) {
-            this.product = new Product();
-            this.product.setId(productId);
-        }
     }
 
     @Override

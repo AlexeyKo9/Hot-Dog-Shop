@@ -1,0 +1,376 @@
+2025-09-13 19:23:36 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 15824 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 19:23:36 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 19:23:36 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 19:23:36 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 19:23:36 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 19:23:36 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 19:23:36 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 31 ms. Found 4 JPA repository interfaces.
+2025-09-13 19:23:37 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 19:23:37 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 19:23:37 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 19:23:37 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 19:23:37 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 820 ms
+2025-09-13 19:23:37 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 19:23:37 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 19:23:37 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 19:23:37 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 19:23:37 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 19:23:37 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 19:23:38 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 19:23:38 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 19:23:38 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 19:23:38 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 19:23:38 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 19:23:38 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 19:23:38 INFO  com.example.demo.Application - Started Application in 2.827 seconds (process running for 3.098)
+2025-09-13 19:23:43 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 19:23:43 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 19:23:43 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 19:23:43 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:23:43 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:23:43 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 19:24:42 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:24:42 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:24:42 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 19:33:03 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 10636 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 19:33:03 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 19:33:03 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 19:33:03 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 19:33:03 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 19:33:03 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 19:33:04 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 4 JPA repository interfaces.
+2025-09-13 19:33:04 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 19:33:04 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 19:33:04 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 19:33:04 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 19:33:04 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 802 ms
+2025-09-13 19:33:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 19:33:04 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 19:33:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 19:33:04 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 19:33:04 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 19:33:04 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 19:33:05 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 19:33:05 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 19:33:05 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 19:33:05 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 19:33:06 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 19:33:06 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 19:33:06 INFO  com.example.demo.Application - Started Application in 2.777 seconds (process running for 3.027)
+2025-09-13 19:33:08 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 19:33:08 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 19:33:08 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 19:37:38 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 5068 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 19:37:38 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 19:37:38 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 19:37:38 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 19:37:38 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 19:37:39 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 19:37:39 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 4 JPA repository interfaces.
+2025-09-13 19:37:39 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 19:37:39 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 19:37:39 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 19:37:39 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 19:37:39 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 810 ms
+2025-09-13 19:37:39 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 19:37:39 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 19:37:39 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 19:37:39 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 19:37:40 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 19:37:40 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 19:37:40 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 19:37:40 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 19:37:41 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 19:37:41 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 19:37:41 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 19:37:41 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 19:37:41 INFO  com.example.demo.Application - Started Application in 2.769 seconds (process running for 3.02)
+2025-09-13 19:37:41 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 19:37:41 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 19:37:41 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 19:48:23 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 10880 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 19:48:23 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 19:48:23 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 19:48:23 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 19:48:23 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 19:48:23 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 19:48:23 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 4 JPA repository interfaces.
+2025-09-13 19:48:23 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 19:48:23 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 19:48:23 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 19:48:23 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 19:48:23 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 776 ms
+2025-09-13 19:48:24 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 19:48:24 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 19:48:24 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 19:48:24 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 19:48:24 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 19:48:24 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 19:48:24 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 19:48:25 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 19:48:25 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 19:48:25 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 19:48:25 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 19:48:25 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 19:48:25 INFO  com.example.demo.Application - Started Application in 2.756 seconds (process running for 3.01)
+2025-09-13 19:48:25 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 19:48:25 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 19:48:25 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-09-13 19:48:31 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:48:31 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:48:31 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 19:49:18 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:49:18 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:49:18 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 19:49:34 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:49:34 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:49:34 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 19:49:39 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:49:39 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:49:39 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 19:50:59 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:50:59 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:50:59 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 19:51:18 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:51:18 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:51:18 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 19:57:22 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 19:57:22 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 19:57:22 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:00:45 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:00:45 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:00:45 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:00:48 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:00:48 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:00:48 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:00:54 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:00:54 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:00:54 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:02:28 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:02:28 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:02:28 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:03:14 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 1896 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 20:03:14 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 20:03:14 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 20:03:14 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 20:03:14 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 20:03:14 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 20:03:14 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 4 JPA repository interfaces.
+2025-09-13 20:03:15 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 20:03:15 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 20:03:15 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 20:03:15 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 20:03:15 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 830 ms
+2025-09-13 20:03:15 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 20:03:15 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 20:03:15 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 20:03:15 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 20:03:15 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 20:03:15 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 20:03:16 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:03:16 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 20:03:16 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 20:03:16 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 20:03:16 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 20:03:16 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 20:03:16 INFO  com.example.demo.Application - Started Application in 2.865 seconds (process running for 3.126)
+2025-09-13 20:03:20 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 20:03:20 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 20:03:20 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 20:03:20 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:03:20 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:03:20 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:03:26 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:03:26 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:03:26 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:04:35 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 10484 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 20:04:35 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 20:04:35 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 20:04:35 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 20:04:35 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 20:04:35 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 20:04:35 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 4 JPA repository interfaces.
+2025-09-13 20:04:36 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 20:04:36 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 20:04:36 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 20:04:36 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 20:04:36 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 820 ms
+2025-09-13 20:04:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 20:04:36 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 20:04:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 20:04:36 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 20:04:36 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 20:04:36 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 20:04:37 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:04:37 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 20:04:37 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 20:04:37 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 20:04:37 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 20:04:37 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 20:04:37 INFO  com.example.demo.Application - Started Application in 2.87 seconds (process running for 3.121)
+2025-09-13 20:04:41 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 20:04:41 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 20:04:41 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 20:04:41 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:04:41 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:04:41 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:04:46 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:04:46 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:04:46 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:04:53 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:04:53 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:04:53 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:06:33 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:06:33 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:06:33 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:08:01 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 3276 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 20:08:01 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 20:08:01 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 20:08:01 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 20:08:01 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 20:08:01 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 20:08:01 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 4 JPA repository interfaces.
+2025-09-13 20:08:01 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 20:08:01 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 20:08:01 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 20:08:02 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 20:08:02 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 822 ms
+2025-09-13 20:08:02 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 20:08:02 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 20:08:02 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 20:08:02 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 20:08:02 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 20:08:02 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 20:08:02 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:08:03 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 20:08:03 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 20:08:03 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 20:08:03 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 20:08:03 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 20:08:03 INFO  com.example.demo.Application - Started Application in 2.803 seconds (process running for 3.05)
+2025-09-13 20:08:06 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 20:08:06 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 20:08:06 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 20:08:06 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:08:06 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:08:06 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:08:12 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:08:12 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:08:12 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:09:19 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 9492 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 20:09:19 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 20:09:19 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 20:09:19 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 20:09:19 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 20:09:20 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 20:09:20 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 4 JPA repository interfaces.
+2025-09-13 20:09:20 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 20:09:20 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 20:09:20 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 20:09:20 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 20:09:20 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 803 ms
+2025-09-13 20:09:20 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 20:09:20 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 20:09:20 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 20:09:20 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 20:09:21 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 20:09:21 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 20:09:21 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:09:21 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 20:09:22 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 20:09:22 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 20:09:22 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 20:09:22 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 20:09:22 INFO  com.example.demo.Application - Started Application in 2.761 seconds (process running for 3.029)
+2025-09-13 20:09:25 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 20:09:25 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 20:09:25 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 20:09:25 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:09:25 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:09:25 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:09:27 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:09:27 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:09:27 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:09:39 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:09:39 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:09:39 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:09:46 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:09:46 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:09:46 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:10:54 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:10:54 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:10:54 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:12:52 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 4840 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 20:12:52 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 20:12:52 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 20:12:52 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 20:12:52 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 20:12:52 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 20:12:52 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 31 ms. Found 4 JPA repository interfaces.
+2025-09-13 20:12:52 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 20:12:52 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 20:12:52 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 20:12:52 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 20:12:52 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 835 ms
+2025-09-13 20:12:52 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 20:12:53 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 20:12:53 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 20:12:53 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 20:12:53 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 20:12:53 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 20:12:53 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:12:54 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 20:12:54 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 20:12:54 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 20:12:54 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 20:12:54 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 20:12:54 INFO  com.example.demo.Application - Started Application in 2.978 seconds (process running for 3.253)
+2025-09-13 20:13:23 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 20:13:23 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 20:13:23 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 20:14:22 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:14:22 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:14:22 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:14:24 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:14:24 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:14:24 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:15:09 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:15:09 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:15:09 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 20:26:51 INFO  com.example.demo.Application - Starting Application using Java 21 with PID 11192 (C:\Users\PC\Downloads\Кусь\Hot-Dog Shop\target\classes started by PC in C:\Users\PC\Downloads\Кусь\Hot-Dog Shop)
+2025-09-13 20:26:51 DEBUG com.example.demo.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-13 20:26:51 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 20:26:51 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 20:26:51 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 20:26:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 20:26:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 32 ms. Found 4 JPA repository interfaces.
+2025-09-13 20:26:52 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-09-13 20:26:52 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-13 20:26:52 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-13 20:26:52 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-13 20:26:52 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 850 ms
+2025-09-13 20:26:52 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-13 20:26:52 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hotdogdb user=SA
+2025-09-13 20:26:52 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-13 20:26:52 INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hotdogdb'
+2025-09-13 20:26:52 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 20:26:52 WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 20:26:53 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 20:26:53 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 20:26:53 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 20:26:53 INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2025-09-13 20:26:53 INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-09-13 20:26:53 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-09-13 20:26:53 INFO  com.example.demo.Application - Started Application in 2.858 seconds (process running for 3.295)
+2025-09-13 20:26:53 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 20:26:53 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-13 20:26:53 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-13 20:26:56 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 20:26:56 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 20:26:56 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 22:04:11 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 22:04:12 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 22:04:12 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
+2025-09-13 22:04:53 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 1
+2025-09-13 22:04:53 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 3
+2025-09-13 22:04:53 DEBUG c.e.demo.controller.ApiController - Успешно загружено 4 ингредиентов для продукта ID: 2
